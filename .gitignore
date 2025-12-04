@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Environment
+.env
+.venv
+
+# Airflow
+logs/
+data/
+plugins/
+include/city_coordinates.json
